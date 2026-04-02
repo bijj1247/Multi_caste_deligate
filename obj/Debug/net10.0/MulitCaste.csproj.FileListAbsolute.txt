@@ -1,0 +1,14 @@
+C:\Users\dell\source\repos\Predicates\MulitCaste\bin\Debug\net10.0\MulitCaste.exe
+C:\Users\dell\source\repos\Predicates\MulitCaste\bin\Debug\net10.0\MulitCaste.deps.json
+C:\Users\dell\source\repos\Predicates\MulitCaste\bin\Debug\net10.0\MulitCaste.runtimeconfig.json
+C:\Users\dell\source\repos\Predicates\MulitCaste\bin\Debug\net10.0\MulitCaste.dll
+C:\Users\dell\source\repos\Predicates\MulitCaste\bin\Debug\net10.0\MulitCaste.pdb
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.AssemblyInfo.cs
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.dll
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\refint\MulitCaste.dll
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.pdb
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\MulitCaste.genruntimeconfig.cache
+C:\Users\dell\source\repos\Predicates\MulitCaste\obj\Debug\net10.0\ref\MulitCaste.dll
